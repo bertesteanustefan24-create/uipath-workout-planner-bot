@@ -1,0 +1,501 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="Main" VisualBasic.Settings="{x:Null}" sap2010:WorkflowViewState.IdRef="ActivityBuilder_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:b="clr-namespace:BAFLayer;assembly=UiPath.BAFLayer.Activities.Packaging" xmlns:isactr="http://schemas.uipath.com/workflow/integration-service-activities/isactr" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:ube="clr-namespace:UiPath.BAF.Enums;assembly=UiPath.Slack" xmlns:ubme="clr-namespace:UiPath.BAF.Models.Entity;assembly=UiPath.Slack" xmlns:ubmv="clr-namespace:UiPath.BAF.Models.Views;assembly=UiPath.Slack" xmlns:ubt="clr-namespace:UiPath.BAF.Telemetry;assembly=UiPath.Slack" xmlns:ucm="clr-namespace:UiPath.CodeGen.Model;assembly=UiPath.Slack" xmlns:ucmc="clr-namespace:UiPath.CodeGen.Models.Connection;assembly=UiPath.Slack" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uiascb="clr-namespace:UiPath.IntegrationService.Activities.SWEntities.CCD878100B3_v2_sub_chat_sub_completion_Create.Bundle;assembly=CCD878100B3_v2_sub_c.SEeOw1azjAS197Nr716SdJ42" xmlns:uiascb1="clr-namespace:UiPath.IntegrationService.Activities.SWEntities.CE5013155F9_send_message_to_channel_v2_Create.Bundle;assembly=CE5013155F9_send_mes.8bpdJ4hVTWJ1Uoa3Y2xAOiK1" xmlns:usa="clr-namespace:UiPath.Slack.Activities;assembly=UiPath.Slack.Activities" xmlns:usam="clr-namespace:UiPath.Slack.Activities.Messages;assembly=UiPath.Slack.Activities" xmlns:use="clr-namespace:UiPath.Slack.Enums;assembly=UiPath.Slack" xmlns:usm="clr-namespace:UiPath.Slack.Models;assembly=UiPath.Slack" xmlns:usm1="clr-namespace:UiPath.Slack.Model;assembly=UiPath.Slack" xmlns:uss="clr-namespace:UiPath.Slack.Services;assembly=UiPath.Slack" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>UiPath.Slack.Enums</x:String>
+      <x:String>UiPath.BAF.Enums</x:String>
+      <x:String>UiPath.Swagger.Models</x:String>
+      <x:String>UiPath.CodeGen.Models.Connection</x:String>
+      <x:String>UiPath.Slack.Models</x:String>
+      <x:String>UiPath.BAF.Models.Connection</x:String>
+      <x:String>UiPath.BAF.Models.Connection.APIConnection</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>UiPath.BAF.Telemetry</x:String>
+      <x:String>BAFLayer</x:String>
+      <x:String>UiPath.BAF.Models</x:String>
+      <x:String>UiPath.BAF.ServiceInterfaces</x:String>
+      <x:String>UiPath.Slack.Activities</x:String>
+      <x:String>UiPath.CodeGen.Activities</x:String>
+      <x:String>UiPath.BAF.Activities</x:String>
+      <x:String>UiPath.BAF.Models.Entity</x:String>
+      <x:String>UiPath.BAF.Models.CrudOperation</x:String>
+      <x:String>UiPath.Slack.Activities.Messages</x:String>
+      <x:String>UiPath.Slack.Model</x:String>
+      <x:String>UiPath.Slack.Model</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>UiPath.IntegrationService.Activities.Runtime.Models.FilterBuilder</x:String>
+      <x:String>UiPath.IntegrationService.Activities.Runtime.Models</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>UiPath.IntegrationService.Activities.Runtime.Helpers.TypeDetailsCustomization</x:String>
+      <x:String>UiPath.IntegrationService.Activities.Runtime.Activities</x:String>
+      <x:String>UiPath.Platform.Activities</x:String>
+      <x:String>UiPath.IntegrationService.Activities.SWEntities.C29A33E8A2D_v2_sub_chat_sub_completion_Create.Bundle</x:String>
+      <x:String>UiPath.IntegrationService.Activities.SWEntities.CCE3C84E204_send_message_to_channel_v2_Create.Bundle</x:String>
+      <x:String>System.Text.RegularExpressions</x:String>
+      <x:String>System.Numerics</x:String>
+      <x:String>UiPath.IntegrationService.Activities.SWEntities.CCD878100B3_v2_sub_chat_sub_completion_Create.Bundle</x:String>
+      <x:String>UiPath.IntegrationService.Activities.SWEntities.CE5013155F9_send_message_to_channel_v2_Create.Bundle</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>PresentationCore</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>UiPath.Slack</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>UiPath.BAFLayer.Activities.Packaging</AssemblyReference>
+      <AssemblyReference>UiPath.Slack.Activities</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>UiPath.IntegrationService.Activities.Runtime</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>C29A33E8A2D_v2_sub_c.GbIwI4VUtcI16cysaRBhPh3</AssemblyReference>
+      <AssemblyReference>CCE3C84E204_send_mes.1MKZF33YftG1aYpKpAnWw63</AssemblyReference>
+      <AssemblyReference>System.CodeDom</AssemblyReference>
+      <AssemblyReference>Microsoft.VisualBasic.Forms</AssemblyReference>
+      <AssemblyReference>Microsoft.VisualBasic.Core</AssemblyReference>
+      <AssemblyReference>System.Linq.Async</AssemblyReference>
+      <AssemblyReference>System.Text.RegularExpressions</AssemblyReference>
+      <AssemblyReference>System.Runtime.Numerics</AssemblyReference>
+      <AssemblyReference>CCD878100B3_v2_sub_c.SEeOw1azjAS197Nr716SdJ42</AssemblyReference>
+      <AssemblyReference>CE5013155F9_send_mes.8bpdJ4hVTWJ1Uoa3Y2xAOiK1</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="Main Sequence" sap:VirtualizedContainerService.HintSize="903.6,2640" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <Sequence.Variables>
+      <Variable x:TypeArguments="x:String" Name="str_AIResponse" />
+      <Variable x:TypeArguments="x:String" Name="str_UserRequest" />
+    </Sequence.Variables>
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <usa:SlackScopeActivity Connection="{x:Null}" DesignConnectionRequest="{x:Null}" ExistingConnection="{x:Null}" SwaggerClient="{x:Null}" DesignConnectionEnabled="True" DisplayName="Slack Scope" ExistingConnectionType="usm:SlackConnection" sap:VirtualizedContainerService.HintSize="518.4,916.8" sap2010:WorkflowViewState.IdRef="SlackScopeActivity_4" RefreshCacheEnabled="False" Scopes="PublicChannels, PrivateChannels, DirectMessage, GroupMessage, Files, Users, Chat, UserGroups, Calls, DND, Emoji, Identity, Pins, Reminders, Reactions, Stars" SelectedAuthType="API Token" SelectedDesignAuthType="API Token" TelemetryEnabled="False" ThrowExceptionOnError="False">
+      <usa:SlackScopeActivity.Body>
+        <ActivityAction x:TypeArguments="b:IScopeActivityContext">
+          <ActivityAction.Argument>
+            <DelegateInArgument x:TypeArguments="b:IScopeActivityContext" Name="ScopeActivityContext" />
+          </ActivityAction.Argument>
+          <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="484.8,773.6" sap2010:WorkflowViewState.IdRef="Sequence_11">
+            <Sequence.Variables>
+              <Variable x:TypeArguments="usm1:Message[]" Name="list_Slack" />
+            </Sequence.Variables>
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <usam:GetMessages BusinessEntityName="{x:Null}" ScopeActivityType="{x:Null}" Status="{x:Null}" ConfiguredBusinessEntity="GetMessages" CrudOperation="Function" DesignConnectionEnabled="True" DisplayName="Get Messages" sap:VirtualizedContainerService.HintSize="451.2,268.8" sap2010:WorkflowViewState.IdRef="GetMessages_3">
+              <usam:GetMessages.BusinessEntity>
+                <ubme:BusinessEntity AuthFields="{x:Null}" Connection="{x:Null}" Id="{x:Null}" Metadata="{x:Reference __ReferenceID0}" Name="GetMessages">
+                  <ubme:BusinessEntity.AllFields>
+                    <scg:List x:TypeArguments="ubme:EntityField" Capacity="0" />
+                  </ubme:BusinessEntity.AllFields>
+                  <ubme:BusinessEntity.EntityMetadata>
+                    <ubme:EntityMetadata Description="{x:Null}" PrimaryFields="{x:Null}" EligibleOperations="-1" IsCustomEntity="False" Name="GetMessages">
+                      <ubme:EntityMetadata.Metadata>
+                        <scg:Dictionary x:TypeArguments="x:String, x:Object" x:Name="__ReferenceID0" />
+                      </ubme:EntityMetadata.Metadata>
+                    </ubme:EntityMetadata>
+                  </ubme:BusinessEntity.EntityMetadata>
+                  <ubme:BusinessEntity.SelectedFields>
+                    <scg:List x:TypeArguments="ubme:EntityField" Capacity="0" />
+                  </ubme:BusinessEntity.SelectedFields>
+                  <ubme:BusinessEntity.TelemetryProperties>
+                    <scg:Dictionary x:TypeArguments="ubt:TelemetryGroup, scg:IDictionary(x:String, x:String)" />
+                  </ubme:BusinessEntity.TelemetryProperties>
+                </ubme:BusinessEntity>
+              </usam:GetMessages.BusinessEntity>
+              <usam:GetMessages.PopulatedAPIParameters>
+                <scg:Dictionary x:TypeArguments="x:String, ubme:EntityField" />
+              </usam:GetMessages.PopulatedAPIParameters>
+              <usam:GetMessages.SelectedFields>
+                <scg:List x:TypeArguments="ubme:EntityField" Capacity="8">
+                  <ucm:CodeGenEntityField x:TypeArguments="use:ConversationType" ArgumentValue="{x:Null}" ContainingType="{x:Null}" FieldFullName="{x:Null}" InArgumentValue="{x:Null}" InOutArgumentValue="{x:Null}" Metadata="{x:Null}" OriginalArgumentType="{x:Null}" OutArgumentValue="{x:Null}" SampleValue="{x:Null}" ArgumentDirection="In" ArgumentType="use:ConversationType" DataType="ConversationType" Description="The type of conversation you want to get messages from" DisplayName="Conversation Type" FieldName="Conversation Type" FormDataType="ComboBox" IsCustomField="False" IsDefault="False" IsDeletable="True" IsIdField="False" IsSelected="False" Mandatory="False" ShouldFilterOnChange="True">
+                    <ucm:CodeGenEntityField.DefaultValue>
+                      <use:ConversationType>Channel</use:ConversationType>
+                    </ucm:CodeGenEntityField.DefaultValue>
+                    <ucm:CodeGenEntityField.Value>
+                      <use:ConversationType>Channel</use:ConversationType>
+                    </ucm:CodeGenEntityField.Value>
+                  </ucm:CodeGenEntityField>
+                  <ucm:CodeGenEntityField x:TypeArguments="x:String" ArgumentValue="{x:Null}" ContainingType="{x:Null}" DefaultValue="{x:Null}" FieldFullName="{x:Null}" InArgumentValue="{x:Null}" InOutArgumentValue="{x:Null}" OriginalArgumentType="{x:Null}" OutArgumentValue="{x:Null}" SampleValue="{x:Null}" Value="{x:Null}" ArgumentDirection="In" ArgumentType="x:String" DataType="String" Description="The name of the channel" DisplayName="Channel Name" FieldName="Channel Name" FormDataType="TextBoxWithButton" IsCustomField="False" IsDefault="False" IsDeletable="True" IsIdField="False" IsSelected="False" Mandatory="False" ShouldFilterOnChange="False">
+                    <ucm:CodeGenEntityField.Metadata>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <ube:WindowType x:Key="WindowType">FindObject</ube:WindowType>
+                        <ubmv:FindObjectInput ParentQuery="{x:Null}" ParentQueryLabel="{x:Null}" Query="{x:Null}" x:Key="WindowTypeInput" IsMultiSelectAllowed="False" ObjectType="Channel" ReturnColumn="Name" ShouldLoadOnStart="False" WindowName="Channel">
+                          <ubmv:FindObjectInput.ColumnsToShow>
+                            <scg:List x:TypeArguments="x:String" Capacity="4">
+                              <x:String>Id</x:String>
+                              <x:String>Name</x:String>
+                            </scg:List>
+                          </ubmv:FindObjectInput.ColumnsToShow>
+                          <ubmv:FindObjectInput.Metadata>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:String x:Key="ChannelTypesKey">public_channel,private_channel</x:String>
+                            </scg:Dictionary>
+                          </ubmv:FindObjectInput.Metadata>
+                          <ubmv:FindObjectInput.QueryFilterColumns>
+                            <scg:List x:TypeArguments="x:String" Capacity="4">
+                              <x:String>Id</x:String>
+                              <x:String>Name</x:String>
+                            </scg:List>
+                          </ubmv:FindObjectInput.QueryFilterColumns>
+                        </ubmv:FindObjectInput>
+                      </scg:Dictionary>
+                    </ucm:CodeGenEntityField.Metadata>
+                  </ucm:CodeGenEntityField>
+                  <ucm:CodeGenEntityField x:TypeArguments="x:String" ContainingType="{x:Null}" DefaultValue="{x:Null}" FieldFullName="{x:Null}" InOutArgumentValue="{x:Null}" Metadata="{x:Null}" OriginalArgumentType="{x:Null}" OutArgumentValue="{x:Null}" SampleValue="{x:Null}" Value="{x:Null}" ArgumentDirection="In" ArgumentType="x:String" DataType="String" Description="The id of the channel" DisplayName="Channel ID" FieldName="Channel ID" FormDataType="ExpressionTextBox" sap2010:WorkflowViewState.IdRef="CodeGenEntityField`1_5" InArgumentValue="C0AJ8KJPNN7" IsCustomField="False" IsDefault="False" IsDeletable="True" IsIdField="False" IsSelected="False" Mandatory="False" ShouldFilterOnChange="False">
+                    <ucm:CodeGenEntityField.ArgumentValue>
+                      <InArgument x:TypeArguments="x:String">C0AJ8KJPNN7</InArgument>
+                    </ucm:CodeGenEntityField.ArgumentValue>
+                  </ucm:CodeGenEntityField>
+                  <ucm:CodeGenEntityField x:TypeArguments="x:Boolean" ArgumentValue="{x:Null}" ContainingType="{x:Null}" DefaultValue="{x:Null}" FieldFullName="{x:Null}" InArgumentValue="{x:Null}" InOutArgumentValue="{x:Null}" Metadata="{x:Null}" OriginalArgumentType="{x:Null}" OutArgumentValue="{x:Null}" SampleValue="{x:Null}" Value="{x:Null}" ArgumentDirection="In" ArgumentType="x:Boolean" DataType="Boolean" Description="If checked, all returned messages are marked as read in Slack. Default is false." DisplayName="MarkAsRead" FieldName="MarkAsRead" FormDataType="ExpressionTextBox" IsCustomField="False" IsDefault="False" IsDeletable="True" IsIdField="False" IsSelected="False" Mandatory="False" ShouldFilterOnChange="False" />
+                  <ucm:CodeGenEntityField x:TypeArguments="x:Int32" ArgumentValue="{x:Null}" ContainingType="{x:Null}" DefaultValue="{x:Null}" FieldFullName="{x:Null}" InArgumentValue="{x:Null}" InOutArgumentValue="{x:Null}" Metadata="{x:Null}" OriginalArgumentType="{x:Null}" OutArgumentValue="{x:Null}" SampleValue="{x:Null}" Value="{x:Null}" ArgumentDirection="In" ArgumentType="x:Int32" DataType="Int32" Description="The maximum number of messages returned. If unspecified, this number is 100." DisplayName="MaxResults" FieldName="MaxResults" FormDataType="ExpressionTextBox" IsCustomField="False" IsDefault="False" IsDeletable="True" IsIdField="False" IsSelected="False" Mandatory="False" ShouldFilterOnChange="False" />
+                  <ucm:CodeGenEntityField x:TypeArguments="usm1:Message[]" ContainingType="{x:Null}" DefaultValue="{x:Null}" FieldFullName="{x:Null}" InArgumentValue="{x:Null}" InOutArgumentValue="{x:Null}" Metadata="{x:Null}" OriginalArgumentType="{x:Null}" SampleValue="{x:Null}" Value="{x:Null}" ArgumentDirection="Out" ArgumentType="usm1:Message[]" DataType="Message[]" Description="An array of the most recent messages in the specified conversation.  If none exist, an empty array is returned." DisplayName="Messages" FieldName="Messages" FormDataType="ExpressionTextBox" sap2010:WorkflowViewState.IdRef="CodeGenEntityField`1_4" IsCustomField="False" IsDefault="False" IsDeletable="True" IsIdField="False" IsSelected="False" Mandatory="False" OutArgumentValue="[list_Slack]" ShouldFilterOnChange="False">
+                    <ucm:CodeGenEntityField.ArgumentValue>
+                      <OutArgument x:TypeArguments="usm1:Message[]">[list_Slack]</OutArgument>
+                    </ucm:CodeGenEntityField.ArgumentValue>
+                  </ucm:CodeGenEntityField>
+                </scg:List>
+              </usam:GetMessages.SelectedFields>
+              <usam:GetMessages.ServiceFactory>
+                <uss:SlackServiceFactory />
+              </usam:GetMessages.ServiceFactory>
+              <usam:GetMessages.TelemetryProperties>
+                <scg:Dictionary x:TypeArguments="ubt:TelemetryGroup, scg:IDictionary(x:String, x:String)" />
+              </usam:GetMessages.TelemetryProperties>
+            </usam:GetMessages>
+            <If Condition="[list_Slack(0).User &lt;&gt; &quot;UiPath&quot;]" sap:VirtualizedContainerService.HintSize="451.2,444.8" sap2010:WorkflowViewState.IdRef="If_4">
+              <If.Then>
+                <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="449.6,225.6" sap2010:WorkflowViewState.IdRef="Sequence_12">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                  <Assign sap:VirtualizedContainerService.HintSize="416,165.6" sap2010:WorkflowViewState.IdRef="Assign_3">
+                    <Assign.To>
+                      <OutArgument x:TypeArguments="x:String">[str_UserRequest]</OutArgument>
+                    </Assign.To>
+                    <Assign.Value>
+                      <InArgument x:TypeArguments="x:String">[list_Slack(0).Text]</InArgument>
+                    </Assign.Value>
+                  </Assign>
+                </Sequence>
+              </If.Then>
+              <If.Else>
+                <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="449.6,89.6" sap2010:WorkflowViewState.IdRef="Sequence_13">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                </Sequence>
+              </If.Else>
+            </If>
+          </Sequence>
+        </ActivityAction>
+      </usa:SlackScopeActivity.Body>
+      <usa:SlackScopeActivity.ConnectionParameters>
+        <scg:List x:TypeArguments="ucmc:ConnectionParam" Capacity="4">
+          <ucmc:ConnectionParam Value="{x:Null}" ArgumentDirection="In" ArgumentType="x:String" Description="The OAuth Access Token" Mandatory="True" Name="API Token">
+            <ucmc:ConnectionParam.ArgumentValue>
+              <InArgument x:TypeArguments="x:String">xoxb-10457289002674-10561156598037-UrYY3EApGFvKkkJqvbGMoohm</InArgument>
+            </ucmc:ConnectionParam.ArgumentValue>
+          </ucmc:ConnectionParam>
+        </scg:List>
+      </usa:SlackScopeActivity.ConnectionParameters>
+      <usa:SlackScopeActivity.DesignConnectionParameters>
+        <scg:List x:TypeArguments="ucmc:ConnectionParam" Capacity="4">
+          <ucmc:ConnectionParam ArgumentValue="{x:Null}" ArgumentDirection="In" ArgumentType="x:String" Description="The OAuth Access Token" Mandatory="True" Name="API Token" Value="S_ENCRYPTED:AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAJNMd0oz7HE6iBE4CB1jqYwAAAAACAAAAAAAQZgAAAAEAACAAAAAjOTvrCawezp2x9FwClzZZkdhO3QfhYi8B+zcomG4IzQAAAAAOgAAAAAIAACAAAADmx9uh7E+Px2RFocWc+Nb4+1h/n3BUltjB1US+h6se/kAAAAASSAEsEeOGYWTpxe6c4J0sZMvQ5QmtXvn+6lMbguzhYmVBIRLpCb4BhPaSZNwYWxT8/5P3Q8DEJnVd/P51jAOtQAAAAJ833XENBfEo3NZW+ONzkp1c7lao9jzKWaGMshRekA5VU9oYolJF0KfdI2d9Zg4DCiw8XYfDQtmM88JEsGY9le4=" />
+        </scg:List>
+      </usa:SlackScopeActivity.DesignConnectionParameters>
+      <usa:SlackScopeActivity.ServiceFactory>
+        <uss:SlackServiceFactory />
+      </usa:SlackScopeActivity.ServiceFactory>
+      <usa:SlackScopeActivity.SupportedAuthTypes>
+        <scg:List x:TypeArguments="x:String" Capacity="4">
+          <x:String>Existing Connection</x:String>
+          <x:String>OAuth Authorization Code</x:String>
+          <x:String>API Token</x:String>
+        </scg:List>
+      </usa:SlackScopeActivity.SupportedAuthTypes>
+      <usa:SlackScopeActivity.TelemetryProperties>
+        <scg:Dictionary x:TypeArguments="ubt:TelemetryGroup, scg:IDictionary(x:String, x:String)" />
+      </usa:SlackScopeActivity.TelemetryProperties>
+    </usa:SlackScopeActivity>
+    <isactr:ConnectorActivity Configuration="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" ConnectionId="258c5c82-8ad6-4fbd-af1f-72cd878100b3" DisplayName="Generate Chat Completion" sap:VirtualizedContainerService.HintSize="518.4,392.8" sap2010:WorkflowViewState.IdRef="ConnectorActivity_1" UiPathActivityTypeId="296e94c2-5189-3dec-8228-e1d757da7de8">
+      <isactr:ConnectorActivity.FieldObjects>
+        <isactr:FieldObject Name="model" Type="FieldArgument">
+          <isactr:FieldObject.Value>
+            <InArgument x:TypeArguments="x:String">gpt-4o-mini</InArgument>
+          </isactr:FieldObject.Value>
+        </isactr:FieldObject>
+        <isactr:FieldObject Name="prompt" Type="FieldArgument">
+          <isactr:FieldObject.Value>
+            <InArgument x:TypeArguments="x:String" xml:space="preserve">["USER MESSAGE: """ + str_UserRequest + """" &amp; vbCrLf &amp; _
+"You are a world-class Certified Personal Trainer (NASM/ACSM) in the United States. Your first task is to analyze the USER MESSAGE above and extract the intended workout duration." &amp; vbCrLf &amp; vbCrLf &amp; _
+"TIME EXTRACTION RULES:" &amp; vbCrLf &amp; _
+"1) Identify the TOTAL time the user has available. If they give a range (e.g., '30-45 min'), pick the LARGEST number (45)." &amp; vbCrLf &amp; _
+"2) If NO duration is mentioned, assume 45 minutes." &amp; vbCrLf &amp; _
+"3) Ignore 'noise' like age, weight, or clock times (e.g., 'at 5 PM') unless it's a duration (e.g., 'for 5 hours')." &amp; vbCrLf &amp; vbCrLf &amp; _
+"WORKOUT REQUIREMENTS (American Style):" &amp; vbCrLf &amp; _
+"- Start with: '🏋️ WORKOUT PLAN'" &amp; vbCrLf &amp; _
+"- Line 2: 'Detected total time: &lt;X&gt;' (Show what you extracted)." &amp; vbCrLf &amp; _
+"- Format: Slack-friendly (bolding, emojis, clean bullets)." &amp; vbCrLf &amp; _
+"- Structure: Warm-up (10%), Main Lift (70%), Finisher/Cool-down (20%)." &amp; vbCrLf &amp; _
+"- Include: Sets x Reps, RPE intensity (1-10), and 1 'Pro Tip' for form." &amp; vbCrLf &amp; _
+"- Include: 1 Alternative exercise (e.g., 'If no barbell, use dumbbells')." &amp; vbCrLf &amp; vbCrLf &amp; _
+"TONE:" &amp; vbCrLf &amp; _
+"- Professional, motivating, American English." &amp; vbCrLf &amp; vbCrLf &amp; _
+"WRAP UP:" &amp; vbCrLf &amp; _
+"- End with ONLY 2 short questions about their goals and injuries."]</InArgument>
+          </isactr:FieldObject.Value>
+        </isactr:FieldObject>
+        <isactr:FieldObject Name="image_type" Type="FieldArgument" />
+        <isactr:FieldObject Name="_file" Type="FieldArgument" />
+        <isactr:FieldObject Name="image_url" Type="FieldArgument" />
+        <isactr:FieldObject Name="instruction" Type="FieldArgument">
+          <isactr:FieldObject.Value>
+            <InArgument x:TypeArguments="x:String" />
+          </isactr:FieldObject.Value>
+        </isactr:FieldObject>
+        <isactr:FieldObject Name="max_tokens" Type="FieldArgument">
+          <isactr:FieldObject.Value>
+            <InArgument x:TypeArguments="x:Int32">1920</InArgument>
+          </isactr:FieldObject.Value>
+        </isactr:FieldObject>
+        <isactr:FieldObject Name="n" Type="FieldArgument">
+          <isactr:FieldObject.Value>
+            <InArgument x:TypeArguments="x:Int32">1</InArgument>
+          </isactr:FieldObject.Value>
+        </isactr:FieldObject>
+        <isactr:FieldObject Name="temperature" Type="FieldArgument">
+          <isactr:FieldObject.Value>
+            <InArgument x:TypeArguments="x:Double">1</InArgument>
+          </isactr:FieldObject.Value>
+        </isactr:FieldObject>
+        <isactr:FieldObject Name="top_p" Type="FieldArgument">
+          <isactr:FieldObject.Value>
+            <InArgument x:TypeArguments="x:Double">1</InArgument>
+          </isactr:FieldObject.Value>
+        </isactr:FieldObject>
+        <isactr:FieldObject Name="_stop" Type="FieldArgument">
+          <isactr:FieldObject.Value>
+            <InArgument x:TypeArguments="x:String" />
+          </isactr:FieldObject.Value>
+        </isactr:FieldObject>
+        <isactr:FieldObject Name="presence_penalty" Type="FieldArgument">
+          <isactr:FieldObject.Value>
+            <InArgument x:TypeArguments="x:Double">0</InArgument>
+          </isactr:FieldObject.Value>
+        </isactr:FieldObject>
+        <isactr:FieldObject Name="frequency_penalty" Type="FieldArgument">
+          <isactr:FieldObject.Value>
+            <InArgument x:TypeArguments="x:Double">0</InArgument>
+          </isactr:FieldObject.Value>
+        </isactr:FieldObject>
+        <isactr:FieldObject Name="user" Type="FieldArgument">
+          <isactr:FieldObject.Value>
+            <InArgument x:TypeArguments="x:String" />
+          </isactr:FieldObject.Value>
+        </isactr:FieldObject>
+        <isactr:FieldObject Name="out_text" Type="FieldArgument">
+          <isactr:FieldObject.Value>
+            <OutArgument x:TypeArguments="x:String">[str_AIResponse]</OutArgument>
+          </isactr:FieldObject.Value>
+        </isactr:FieldObject>
+        <isactr:FieldObject Name="Jit_v2_sub_chat_sub_completion" Type="FieldArgument">
+          <isactr:FieldObject.Value>
+            <OutArgument x:TypeArguments="uiascb:v2_sub_chat_sub_completion_Create" />
+          </isactr:FieldObject.Value>
+        </isactr:FieldObject>
+      </isactr:ConnectorActivity.FieldObjects>
+    </isactr:ConnectorActivity>
+    <If Condition="[String.IsNullOrWhiteSpace(str_AIResponse)]" sap:VirtualizedContainerService.HintSize="518.4,401.6" sap2010:WorkflowViewState.IdRef="If_2">
+      <If.Then>
+        <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="449.6,173.6" sap2010:WorkflowViewState.IdRef="Sequence_5">
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+          <ui:MessageBox Caption="{x:Null}" ChosenButton="{x:Null}" AutoCloseAfter="00:00:00" DisplayName="Message Box" sap:VirtualizedContainerService.HintSize="416,113.6" sap2010:WorkflowViewState.IdRef="MessageBox_1" Text="[&quot;Warning: The AI returned an empty response. Check your API key or Prompt.&quot;]" />
+        </Sequence>
+      </If.Then>
+      <If.Else>
+        <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="449.6,89.6" sap2010:WorkflowViewState.IdRef="Sequence_6">
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+        </Sequence>
+      </If.Else>
+    </If>
+    <usa:SlackScopeActivity Connection="{x:Null}" DesignConnectionRequest="{x:Null}" ExistingConnection="{x:Null}" SwaggerClient="{x:Null}" DesignConnectionEnabled="True" DisplayName="Slack Scope" ExistingConnectionType="usm:SlackConnection" sap:VirtualizedContainerService.HintSize="518.4,905.6" sap2010:WorkflowViewState.IdRef="SlackScopeActivity_2" RefreshCacheEnabled="False" Scopes="PublicChannels, PrivateChannels, DirectMessage, GroupMessage, Files, Users, Chat, UserGroups, Calls, DND, Emoji, Identity, Pins, Reminders, Reactions, Stars" SelectedAuthType="API Token" SelectedDesignAuthType="API Token" TelemetryEnabled="False" ThrowExceptionOnError="False">
+      <usa:SlackScopeActivity.Body>
+        <ActivityAction x:TypeArguments="b:IScopeActivityContext">
+          <ActivityAction.Argument>
+            <DelegateInArgument x:TypeArguments="b:IScopeActivityContext" Name="ScopeActivityContext" />
+          </ActivityAction.Argument>
+          <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="449.6,771.2" sap2010:WorkflowViewState.IdRef="Sequence_7">
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <isactr:ConnectorActivity Configuration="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" ConnectionId="4d686189-0eb8-4511-a244-ebe5013155f9" DisplayName="Send Message to Channel" sap:VirtualizedContainerService.HintSize="416,711.2" sap2010:WorkflowViewState.IdRef="ConnectorActivity_2" UiPathActivityTypeId="37a305b2-89b1-315d-b73f-1778839a6c47">
+              <isactr:ConnectorActivity.FieldObjects>
+                <isactr:FieldObject Name="channel" Type="FieldArgument">
+                  <isactr:FieldObject.Value>
+                    <InArgument x:TypeArguments="x:String">C0AJ8KJPNN7</InArgument>
+                  </isactr:FieldObject.Value>
+                </isactr:FieldObject>
+                <isactr:FieldObject Name="messageToSend" Type="FieldArgument">
+                  <isactr:FieldObject.Value>
+                    <InArgument x:TypeArguments="x:String">[str_AIResponse]</InArgument>
+                  </isactr:FieldObject.Value>
+                </isactr:FieldObject>
+                <isactr:FieldObject Name="send_as" Type="FieldArgument">
+                  <isactr:FieldObject.Value>
+                    <InArgument x:TypeArguments="x:String">bot</InArgument>
+                  </isactr:FieldObject.Value>
+                </isactr:FieldObject>
+                <isactr:FieldObject Name="fields" Type="FieldArgument">
+                  <isactr:FieldObject.Value>
+                    <InArgument x:TypeArguments="x:String" />
+                  </isactr:FieldObject.Value>
+                </isactr:FieldObject>
+                <isactr:FieldObject Name="buttons" Type="FieldArgument">
+                  <isactr:FieldObject.Value>
+                    <InArgument x:TypeArguments="x:String" />
+                  </isactr:FieldObject.Value>
+                </isactr:FieldObject>
+                <isactr:FieldObject Name="image" Type="FieldArgument">
+                  <isactr:FieldObject.Value>
+                    <InArgument x:TypeArguments="x:String" />
+                  </isactr:FieldObject.Value>
+                </isactr:FieldObject>
+                <isactr:FieldObject Name="parse" Type="FieldArgument" />
+                <isactr:FieldObject Name="link_names" Type="FieldArgument" />
+                <isactr:FieldObject Name="unfurl_links" Type="FieldArgument" />
+                <isactr:FieldObject Name="username" Type="FieldArgument">
+                  <isactr:FieldObject.Value>
+                    <InArgument x:TypeArguments="x:String" />
+                  </isactr:FieldObject.Value>
+                </isactr:FieldObject>
+                <isactr:FieldObject Name="icon_emoji" Type="FieldArgument">
+                  <isactr:FieldObject.Value>
+                    <InArgument x:TypeArguments="x:String" />
+                  </isactr:FieldObject.Value>
+                </isactr:FieldObject>
+                <isactr:FieldObject Name="Jit_send_message_to_channel_v2" Type="FieldArgument">
+                  <isactr:FieldObject.Value>
+                    <OutArgument x:TypeArguments="uiascb1:send_message_to_channel_v2_Create" />
+                  </isactr:FieldObject.Value>
+                </isactr:FieldObject>
+                <isactr:FieldObject Name="out_ts" Type="FieldArgument">
+                  <isactr:FieldObject.Value>
+                    <OutArgument x:TypeArguments="x:String" />
+                  </isactr:FieldObject.Value>
+                </isactr:FieldObject>
+              </isactr:ConnectorActivity.FieldObjects>
+            </isactr:ConnectorActivity>
+          </Sequence>
+        </ActivityAction>
+      </usa:SlackScopeActivity.Body>
+      <usa:SlackScopeActivity.ConnectionParameters>
+        <scg:List x:TypeArguments="ucmc:ConnectionParam" Capacity="4">
+          <ucmc:ConnectionParam Value="{x:Null}" ArgumentDirection="In" ArgumentType="x:String" Description="The OAuth Access Token" Mandatory="True" Name="API Token">
+            <ucmc:ConnectionParam.ArgumentValue>
+              <InArgument x:TypeArguments="x:String">xoxb-10457289002674-10561156598037-UrYY3EApGFvKkkJqvbGMoohm</InArgument>
+            </ucmc:ConnectionParam.ArgumentValue>
+          </ucmc:ConnectionParam>
+        </scg:List>
+      </usa:SlackScopeActivity.ConnectionParameters>
+      <usa:SlackScopeActivity.DesignConnectionParameters>
+        <scg:List x:TypeArguments="ucmc:ConnectionParam" Capacity="4">
+          <ucmc:ConnectionParam ArgumentValue="{x:Null}" ArgumentDirection="In" ArgumentType="x:String" Description="The OAuth Access Token" Mandatory="True" Name="API Token" Value="S_ENCRYPTED:AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAJNMd0oz7HE6iBE4CB1jqYwAAAAACAAAAAAAQZgAAAAEAACAAAAArVJZn9V54X747DOnSyeN0BrWLEnvrz83b2pjpDoQEkAAAAAAOgAAAAAIAACAAAAC/c3zsRlhAwDaDzAZW0ViqETlzCJFBarCsT4U+ysXDQkAAAAA4rNgQjBjx8al4jaCFfl6k9sbCWO9W/di3jW/49Gy7tVJWqoLrJcidLIud2VbuRrY9X76H4Pzav8/kg3E+EtFcQAAAALVExHUohXwXpbHfTuLu1L0GNmv1ahCtwItNs1e98tpCmrYBsZNlOEpw69wKzn5c1LzsaJJ0i7ajM4r+58NXaOs=" />
+        </scg:List>
+      </usa:SlackScopeActivity.DesignConnectionParameters>
+      <usa:SlackScopeActivity.ServiceFactory>
+        <uss:SlackServiceFactory />
+      </usa:SlackScopeActivity.ServiceFactory>
+      <usa:SlackScopeActivity.SupportedAuthTypes>
+        <scg:List x:TypeArguments="x:String" Capacity="4">
+          <x:String>Existing Connection</x:String>
+          <x:String>OAuth Authorization Code</x:String>
+          <x:String>API Token</x:String>
+        </scg:List>
+      </usa:SlackScopeActivity.SupportedAuthTypes>
+      <usa:SlackScopeActivity.TelemetryProperties>
+        <scg:Dictionary x:TypeArguments="ubt:TelemetryGroup, scg:IDictionary(x:String, x:String)" />
+      </usa:SlackScopeActivity.TelemetryProperties>
+    </usa:SlackScopeActivity>
+  </Sequence>
+</Activity>
